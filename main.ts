@@ -1,30 +1,27 @@
 /* Copyright (c) 2020 MTHS All rights reserved
  *
  * Created by: Sami Osman
- * Created on: Oct 2025
- * This program ...
+ * Created on: Nov 2025
 */
 
 
-// variable
-const servoNumber1 = robotbit.Servos.S1
+const servo1 = robotbit.Servos.S1
 
-// set up
 basic.clearScreen()
 basic.showIcon(IconNames.Happy)
 
-// turns to 0 degrees when you press A
+// Move to 0 degrees when A is pressed
 input.onButtonPressed(Button.A, function () {
     basic.clearScreen()
-    basic.showString('0')
-    robotbit.Servo(servoNumber1, 0)
+    basic.showString("0")
+    robotbit.Servo(servo1, 0)
     basic.showIcon(IconNames.SmallSquare)
 })
 
-// turns to 180 degrees when you press B
+// Move to 180 degrees when B is pressed
 input.onButtonPressed(Button.B, function () {
     basic.clearScreen()
-    basic.showString('180')
-    robotbit.Servo(servoNumber1, 180)
+    basic.showString("180")
+    robotbit.Servo(servo1, 180)
     basic.showIcon(IconNames.SmallSquare)
 })
